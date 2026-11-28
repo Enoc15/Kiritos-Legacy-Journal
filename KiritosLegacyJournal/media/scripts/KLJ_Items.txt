@@ -1,0 +1,17 @@
+module KiritosLegacyJournal
+{
+    item KLJJournal
+    {
+        DisplayCategory = Literature,
+        Type = Normal,
+        DisplayName = Kirito's Legacy Journal,
+        Icon = Item_KLJJournal,
+        Weight = 1.0,
+
+        CanStoreWater = FALSE,
+        IsCookable = FALSE,
+
+        Tooltip = Tooltip_KLJJournal,
+        WorldStaticModel = Book,
+    }
+}

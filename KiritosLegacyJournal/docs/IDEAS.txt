@@ -1,0 +1,15 @@
+- Multiple journals.
+- Journal quality system.
+- XP decay.
+- Partial memory recovery.
+- Legacy bloodline.
+- Death coordinates.
+- Auto-save memories.
+- Journal upgrades.
+
+REJECTED / MAYBE
+
+- Cloud storage
+- Instant skill transfer
+- Respawn with skills automatically
+- Journal ownership system.

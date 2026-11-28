@@ -1,0 +1,19 @@
+{
+    "Sandbox_KLJ": "Legado de Kirito",
+
+    "Sandbox_RecoveryRate": "Porcentaje de Recuperación",
+
+    "Sandbox_RecoveryRate_option1": "0 %",
+    "Sandbox_RecoveryRate_option2": "25 %",
+    "Sandbox_RecoveryRate_option3": "50 %",
+    "Sandbox_RecoveryRate_option4": "75 %",
+    "Sandbox_RecoveryRate_option5": "100 %",
+
+    "Sandbox_RecoverSkills": "Recuperar Habilidades",
+    "Sandbox_RecoverSkills_option1": "Desactivado",
+    "Sandbox_RecoverSkills_option2": "Activado",
+
+    "Sandbox_RecoverRecipes": "Recuperar Recetas",
+    "Sandbox_RecoverRecipes_option1": "Desactivado",
+    "Sandbox_RecoverRecipes_option2": "Activado"
+}

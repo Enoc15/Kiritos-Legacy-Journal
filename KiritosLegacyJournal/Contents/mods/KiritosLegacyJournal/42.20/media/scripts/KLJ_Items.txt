@@ -1,0 +1,21 @@
+module KiritosLegacyJournal
+{
+    item KLJJournal
+    {
+        DisplayName = Kirito's Legacy Journal,
+        DisplayCategory = Literature,
+
+        ItemType = base:normal,
+
+        Weight = 0.8,
+
+        Icon = KLJJournal,
+
+        CanStack = false,
+
+        StaticModel = Book,
+        WorldStaticModel = Book_Ground,
+
+        DisappearOnUse = FALSE,
+    }
+}

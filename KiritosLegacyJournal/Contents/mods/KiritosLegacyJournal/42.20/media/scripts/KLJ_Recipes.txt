@@ -1,0 +1,27 @@
+module Base
+{
+    craftRecipe CraftKLJJournal
+    {
+        timedAction = Making,
+        time = 90,
+
+        Tags = AnySurfaceCraft,
+
+        category = Literature,
+
+        OnTest = KLJ_CanCraftJournal,
+        OnCreate = KLJ_OnCreateJournal,
+
+        inputs
+        {
+            item 6 [Base.SheetPaper2],
+            item 6 [Base.LeatherStrips],
+            item 2 [Base.Glue;Base.Woodglue],
+        }
+
+        outputs
+        {
+            item 1 KiritosLegacyJournal.KLJJournal,
+        }
+    }
+}

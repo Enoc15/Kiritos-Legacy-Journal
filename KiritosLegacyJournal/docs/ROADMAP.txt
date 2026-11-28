@@ -1,0 +1,48 @@
+====================
+V1
+====================
+- Journal Item
+- Save XP
+- Save Skills
+
+====================
+V1.1
+====================
+- Traits
+
+====================
+V1.2
+====================
+- Profession
+
+====================
+V1.3
+====================
+- Recipes
+
+====================
+V2
+====================
+- Statistics
+
+====================
+V3
+====================
+- Legacy System
+
+====================
+V0.X
+- Investigate Build Version Structure (42.xx)
+- Check common folder usage
+- Verify Build 42 mod loading rules
+- Review Build 42 multiplayer mod requirements
+====================
+
+Notes
+- Support modded skills.
+- Support modded recipes.
+- Ignore missing mods safely.
+- Multiplayer compatibility.
+
+-Future
+- Build-specific folders (42.xx support)
